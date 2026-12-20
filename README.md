@@ -1,6 +1,11 @@
-# SlopSync Labs — NPM Export Import
+# NPM Export Import
 
 A Home Assistant app for exporting and importing Nginx Proxy Manager configuration.
+
+Maintained by [DIAZGZA](https://github.com/DIAZGZA). Based on
+[SlopSync-Labs/ha-app-npm-export-import](https://github.com/SlopSync-Labs/ha-app-npm-export-import).
+
+Works with [Nginx Proxy Manager (Local CA)](https://github.com/DIAZGZA/Ha-Nginx-Proxy-Manager-Local-CA).
 
 ## Adding This Repository to Home Assistant
 
@@ -9,7 +14,7 @@ A Home Assistant app for exporting and importing Nginx Proxy Manager configurati
 3. Add the following URL:
 
 ```text
-https://github.com/SlopSync-Labs/ha-app-npm-export-import
+https://github.com/DIAZGZA/ha-app-npm-export-import
 ```
 
 Three variants will be available:

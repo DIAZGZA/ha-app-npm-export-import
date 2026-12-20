@@ -912,7 +912,7 @@ _HTML = r"""<!DOCTYPE html>
     </div>
   </div>
 
-  <div class="page-footer">SlopSync Labs &middot; v__VERSION__</div>
+  <div class="page-footer">DIAZGZA &middot; v__VERSION__</div>
 </div><!-- .container -->
 
   <div id="otp-overlay">

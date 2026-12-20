@@ -55,8 +55,8 @@ jobs:
           platforms: ${{ matrix.platform }}
           push: true
           tags: |
-            ghcr.io/slopsync-labs/ha-app-npm-export-import/${{ matrix.ha_arch }}-addon-npm-export-import:${{ steps.version.outputs.version }}
-            ghcr.io/slopsync-labs/ha-app-npm-export-import/${{ matrix.ha_arch }}-addon-npm-export-import:latest
+            ghcr.io/diazgza/ha-app-npm-export-import/${{ matrix.ha_arch }}-addon-npm-export-import:${{ steps.version.outputs.version }}
+            ghcr.io/diazgza/ha-app-npm-export-import/${{ matrix.ha_arch }}-addon-npm-export-import:latest
           build-args: |
             BUILD_VERSION=${{ steps.version.outputs.version }}
             BUILD_ARCH=${{ matrix.ha_arch }}
@@ -103,7 +103,7 @@ jobs:
 
           # Add reference to upstream repository
           echo "" >> /tmp/changelog.txt
-          echo "[View the GitHub repository](https://github.com/SlopSync-Labs/ha-app-npm-export-import)" >> /tmp/changelog.txt
+          echo "[View the GitHub repository](https://github.com/DIAZGZA/ha-app-npm-export-import)" >> /tmp/changelog.txt
 
           # Store as multiline output
           {

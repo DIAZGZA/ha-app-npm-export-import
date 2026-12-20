@@ -4,7 +4,8 @@ This file gives Claude Code context for working in this repository.
 
 ## What This Repo Is
 
-A Home Assistant app repository maintained by **SlopSync-Labs** containing a single app:
+A Home Assistant app repository maintained by **DIAZGZA** (based on SlopSync-Labs/ha-app-npm-export-import)
+containing a single app:
 **NPM Export Import** — a tool for exporting and importing Nginx Proxy Manager configuration.
 
 ## Repository Layout
@@ -12,7 +13,7 @@ A Home Assistant app repository maintained by **SlopSync-Labs** containing a sin
 ```text
 /
 ├── repository.yaml          # HA repository manifest (name, url, maintainer)
-├── LICENSE                  # MIT, copyright SlopSync-Labs
+├── LICENSE                  # MIT, copyright SlopSync-Labs and DIAZGZA
 ├── README.md
 ├── CLAUDE.md                # This file
 ├── .markdownlint.json       # Markdown linting config
